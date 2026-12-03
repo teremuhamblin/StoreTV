@@ -1,0 +1,16 @@
+# Système
+.DS_Store
+Thumbs.db
+# Éditeurs
+.idea/
+.vscode/
+# Secrets (ne jamais publier d'identifiants)
+*.env
+*.key
+# Android
+*.apk
+*.aab
+*.log
+# Playlists privées
+private/
+*.private.m3u
