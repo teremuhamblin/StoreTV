@@ -1,3 +1,5 @@
+###### .github/CONTRIBUTING.md
+
 # Contribuer
 1. Forkez le dépôt et créez une branche (`ajout-chaine-xxx`).
 2. Ajoutez ou corrigez une entrée dans `playlist/storetv.m3u`.
